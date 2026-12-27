@@ -3,7 +3,7 @@
 
 package:
   name: r-mosaiccalc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 399c280824d0c29b39cb1e01ebb9af28397a470b7199f160898acb23b57403bb
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
